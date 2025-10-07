@@ -1,0 +1,5 @@
+{
+  "name": "Solar Success AI",
+  "description": "A web application for solar companies to manage post-installation client feedback and generate targeted upgrade offers, with generative AI powering sentiment analysis, personalized imagery, and custom offer creation.",
+  "requestFramePermissions": []
+}
